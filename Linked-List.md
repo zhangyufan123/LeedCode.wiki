@@ -183,3 +183,4 @@ while (curA->next!=NULL) {
 ```
 
 ### 142. 环形链表
+![explain](https://github.com/zhangyufan123/LeedCode/blob/master/8d424dc702d2b3de1b09218f9e469b7.jpg)
